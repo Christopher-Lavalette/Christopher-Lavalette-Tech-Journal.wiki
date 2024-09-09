@@ -18,15 +18,15 @@ The biggest issue for the lab was getting the VMware to work for the lab, and as
 The biggest issue of this lab was that the packet tracer application was not on the computer in the lab I was using. Luckily I had my laptop with me and I was able to download packet tracer, and then from there the lab was simply following the instructions.
 
 ## Questions to answer:
-How do you deploy workstations and switches in Packet Tracer?
+###How do you deploy workstations and switches in Packet Tracer?
 
 In the bottom left of packet tracer, click end devices, and then end devices again to select a PC you want to add. For switches, click network devices and then switches and pick the switch you want.  
 
-How do connect these devices with cables?
+###How do connect these devices with cables?
 
 For a PC to Switch, click connections in the bottom left, and select copper straight through. For a switch to switch, select copper crossover cable instead.
 
-How do you access the command-line terminal on a Packet Tracer PC?
+###How do you access the command-line terminal on a Packet Tracer PC?
 
 To access CMD in packet tracer on a PC:
 1. Click on the PC you want to access
@@ -45,18 +45,18 @@ To access CMD in packet tracer on a PC:
 There were no serious issues during this lab for me, finding the packet was absolutely no issue with the ICMP filter on in Wireshark.
 
 ## Questions to answer:
-What is a MAC address and what are its components?
+###What is a MAC address and what are its components?
 
 A MAC address is a device identifier which is assigned by the manufacture and written on the NIC of the computer. A MAC address is comprised of 6, 2 digit hexadecimal numbers. the first three represent the OUI which is the label for the manufacture of the device. The last three are unique to the device made by that manufacture.
 
-How to get a MAC address.
+###How to get a MAC address.
 
 In CMD, the command "ipconfig /all" will show the MAC address for the computer being used. 
 
-What is Wireshark and how to use it. 
+###What is Wireshark and how to use it. 
 
 Wireshark is an software application used for protocol analyzation over a network. After opening Wireshark click the network you want to record and then click the blue shark fin to record. 
 
-How to find a protocol in Wireshark.
+###How to find a protocol in Wireshark.
 
 If you are looking for a specific protocol in Wireshark filters at the top of the screen can be used to search for specific protocols that were recorded.
