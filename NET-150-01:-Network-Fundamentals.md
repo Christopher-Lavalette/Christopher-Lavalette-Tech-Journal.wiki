@@ -19,5 +19,12 @@ The biggest issue of this lab was that the packet tracer application was not on 
 
 ## Questions to answer:
 How do you deploy workstations and switches in Packet Tracer?
+
 How do connect these devices with cables?
+
 How do you access the command-line terminal on a Packet Tracer PC?
+
+To access CMD in packet tracer on a PC:
+1. Click on the PC you want to access
+2. Click Desktop
+3. Select Command Prompt
