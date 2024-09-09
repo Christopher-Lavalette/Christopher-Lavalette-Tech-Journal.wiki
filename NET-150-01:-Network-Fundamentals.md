@@ -9,7 +9,7 @@
 The biggest issue for the lab was getting the VMware to work for the lab, and as soon as the software was added to the lab computers, I was able to finish the lab with no more issues.
 
 # 9/3/24 - Lab 2-1 - Exploring the packet tracer application and some of its implementations.
-### Stuff I found usefull:
+## Stuff I found usefull:
 * straight trough cable - A straight through cable is a copper cable used in networking for connecting devices of different types
 
 * crossover cable - A crossover cable is a copper cable used in networking for connecting devices of the same type.
