@@ -20,6 +20,8 @@ The biggest issue of this lab was that the packet tracer application was not on 
 ## Questions to answer:
 How do you deploy workstations and switches in Packet Tracer?
 
+In the bottom left of packet tracer, click end devices, and then end devices again to select a PC you want to add. For switches, click network devices and then switches and pick the switch you want.  
+
 How do connect these devices with cables?
 
 How do you access the command-line terminal on a Packet Tracer PC?
