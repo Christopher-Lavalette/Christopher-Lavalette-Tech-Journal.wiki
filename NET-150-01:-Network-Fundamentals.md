@@ -16,3 +16,8 @@ The biggest issue for the lab was getting the VMware to work for the lab, and as
 
 ### Issues encountered during the lab:
 The biggest issue of this lab was that the packet tracer application was not on the computer in the lab I was using. Luckily I had my laptop with me and I was able to download packet tracer, andthen from there the lab was simply following the instructions.
+
+## Questions to answer:
+How do you deploy workstations and switches in Packet Tracer?
+How do connect these devices with cables?
+How do you access the command-line terminal on a Packet Tracer PC?
