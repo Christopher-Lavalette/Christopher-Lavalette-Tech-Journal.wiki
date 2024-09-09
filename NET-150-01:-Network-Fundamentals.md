@@ -24,6 +24,8 @@ In the bottom left of packet tracer, click end devices, and then end devices aga
 
 How do connect these devices with cables?
 
+For a PC to Switch, click connections in the bottom left, and select copper straight through. For a switch to switch, select copper crossover cable instead.
+
 How do you access the command-line terminal on a Packet Tracer PC?
 
 To access CMD in packet tracer on a PC:
