@@ -8,10 +8,11 @@
 ### Issues encountered during the lab:
 The biggest issue for the lab was getting the VMware to work for the lab, and as soon as the software was added to the lab computers, I was able to finish the lab with no more issues.
 
-# 9/3/24 - Lab 2-1 - Exploring the packet tracer application and some of its implementations.
+# 9/3/24 - Lab 2-1 - Exploring the packet tracer application and some of its implementations such as connecting computers to switches.
 ## Stuff I found usefull:
 * straight trough cable - A straight through cable is a copper cable used in networking for connecting devices of different types
 
 * crossover cable - A crossover cable is a copper cable used in networking for connecting devices of the same type.
 
-### Issues encountered during the lab
+### Issues encountered during the lab:
+The biggest issue of this lab was that the packet tracer application was not on the computer in the lab I was using. Luckily I had my laptop with me and I was able to download packet tracer, andthen from there the lab was simply following the instructions.
