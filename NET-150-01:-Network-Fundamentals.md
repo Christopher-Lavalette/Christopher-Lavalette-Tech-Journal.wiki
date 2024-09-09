@@ -4,5 +4,5 @@
 
 * **tracert** - Tracert is a command used to visualize the path between two devices on a network. Tracert will show any hops encountered on its path and the time it took to reach each hop as well.
 
-* **nslookup **- Nslookup is a command used for DNS related issues. Nslookup can be done to look for an IP address for a domain name or a domain name for an IP address.
+* **nslookup**- Nslookup is a command used for DNS related issues. Nslookup can be done to look for an IP address for a domain name or a domain name for an IP address.
 ## Issues encountered during the lab:
