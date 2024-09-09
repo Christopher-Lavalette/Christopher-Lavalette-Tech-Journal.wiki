@@ -46,13 +46,17 @@ There were no serious issues during this lab for me, finding the packet was abso
 
 ## Questions to answer:
 What is a MAC address and what are its components?
+
 A MAC address is a device identifier which is assigned by the manufacture and written on the NIC of the computer. A MAC address is comprised of 6, 2 digit hexadecimal numbers. the first three represent the OUI which is the label for the manufacture of the device. The last three are unique to the device made by that manufacture.
 
 How to get a MAC address.
+
 In CMD, the command "ipconfig /all" will show the MAC address for the computer being used. 
 
 What is Wireshark and how to use it. 
+
 Wireshark is an software application used for protocol analyzation over a network. After opening Wireshark click the network you want to record and then click the blue shark fin to record. 
 
 How to find a protocol in Wireshark.
+
 If you are looking for a specific protocol in Wireshark filters at the top of the screen can be used to search for specific protocols that were recorded.
