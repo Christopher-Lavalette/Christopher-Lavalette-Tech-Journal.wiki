@@ -34,4 +34,10 @@ To access CMD in packet tracer on a PC:
 3. Select Command Prompt
 
 # 9/6/24 - Lab 2-2 - Using Wireshark to observe network traffic.
-##Stuff I found usefull:
+## Stuff I found usefull:
+*
+*
+*
+### Issues encountered during the lab:
+
+## Questions to answer:
