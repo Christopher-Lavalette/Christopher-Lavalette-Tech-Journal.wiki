@@ -6,3 +6,4 @@
 
 * nslookup- Nslookup is a command used for DNS related issues. Nslookup can be done to look for an IP address for a domain name or a domain name for an IP address.
 ### Issues encountered during the lab:
+The biggest issue for the lab was getting the VMware to work in the lab, and as soon as the software was added to the lab computers, I was able to finish the lab with no more issues.
