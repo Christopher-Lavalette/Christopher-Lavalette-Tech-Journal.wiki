@@ -62,3 +62,6 @@ Wireshark is an software application used for protocol analyzation over a networ
 If you are looking for a specific protocol in Wireshark filters at the top of the screen can be used to search for specific protocols that were recorded.
 
 # 9/10/24 - Lab 3-1 - Observing ARP in Packet tracer.
+## Stuff I found useful:
+### Issues encountered during the lab:
+## Questions to answer:
