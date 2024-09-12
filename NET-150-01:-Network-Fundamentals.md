@@ -63,11 +63,11 @@ If you are looking for a specific protocol in Wireshark filters at the top of th
 
 # 9/10/24 - Lab 3-1 - Observing ARP in Packet tracer.
 ## Stuff I found useful:
-*sudo - The Sudo command in Linux allows for higher account privileges allowing for commands to be done that need more authority of the system.
+* sudo - The Sudo command in Linux allows for higher account privileges allowing for commands to be done that need more authority of the system.
 
-*arp -d / ip -s -s neigh flush all - Commands used for clearing the ARP cache. 
+* arp -d / ip -s -s neigh flush all - Commands used for clearing the ARP cache. 
 
-*ip route - A command used for finding the deafult gateway in Linux
+* ip route - A command used for finding the deafult gateway in Linux
 
 ### Issues encountered during the lab:
 One issue encountered during the lab was finding the default gateway, luckily I was able to find the command from the Linux CMD help section which showed the ip route command which is useful for finding the default gateway. 
