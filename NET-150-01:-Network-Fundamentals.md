@@ -79,3 +79,17 @@ The command for dumping an ARP cache in linux is arp -d / ip -s -s neigh flush a
 ### Optional, If you have administrator access to a Windows 10 system, can you figure out how to install Wireshark, dump your ARP cache, and capture the associated ARP traffic to and from your default gateway?  You will likely need to do this in follow on networking classes or in the likely event that you get a Windows VM in near future.
 
 I was able to install and run Wireshark on the Windows 10 VM. Wireshark is downloadable from googling Wireshark and installing it from the download link. In Windows CMD the command ARP -a will dump the ARP cache. I was also then able to ping the default gateway and in combination with using Wirehark to capture the packets just as I did in the lab steps above.
+
+# 9/13/24 - Lab 3-2 - Exploring broadcast domains in Wireshark.
+## Stuff I found useful:
+*
+*
+*
+
+### Issues encountered during the lab:
+An issue encountered in the lab was switching from one OS to the other half way through doing the lab because it made it so I haed to restart the work I had already done. 
+
+## Questions to answer:
+### Make sure you understand ARP
+
+### Make sure you know how to capture a packet and how to look through network traffic. 
