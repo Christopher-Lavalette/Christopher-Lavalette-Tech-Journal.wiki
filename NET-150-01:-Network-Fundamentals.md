@@ -82,8 +82,9 @@ I was able to install and run Wireshark on the Windows 10 VM. Wireshark is downl
 
 # 9/13/24 - Lab 3-2 - Exploring broadcast domains in Wireshark.
 ## Stuff I found useful:
-*Wireshark ICMP filter - Used for viewing any ping related traffic
-*Wireshark ARP filter - Used for viewing ARP packets in a capture
+* Wireshark ICMP filter - Used for viewing any ping related traffic
+
+* Wireshark ARP filter - Used for viewing ARP packets in a capture
 
 ### Issues encountered during the lab:
 An issue encountered in the lab was switching from one OS to the other half way through doing the lab because it made it so I had to restart the work I had already done. 
