@@ -82,14 +82,15 @@ I was able to install and run Wireshark on the Windows 10 VM. Wireshark is downl
 
 # 9/13/24 - Lab 3-2 - Exploring broadcast domains in Wireshark.
 ## Stuff I found useful:
-*
-*
-*
+*Wireshark ICMP filter - Used for viewing any ping related traffic
+*Wireshark ARP filter - Used for viewing ARP packets in a capture
 
 ### Issues encountered during the lab:
-An issue encountered in the lab was switching from one OS to the other half way through doing the lab because it made it so I haed to restart the work I had already done. 
+An issue encountered in the lab was switching from one OS to the other half way through doing the lab because it made it so I had to restart the work I had already done. 
 
 ## Questions to answer:
 ### Make sure you understand ARP
+ARP or Address Resolution Protocol is used for mapping IP addresses to their MAC addresses on a local network. All devices on a network are located and marked by their IP address but because NICs only have MAC addresses, ARP gets used for network traffic. Typically a device will store the ARP address of a device in an ARP table which will allow for a device to not constantly broadcast ARP requests to a device that it regularly contacts.
 
 ### Make sure you know how to capture a packet and how to look through network traffic. 
+I know how to capture network traffic using Wireshark and I know how to apply filters to search for specific protocols like ARP or ICMP.
