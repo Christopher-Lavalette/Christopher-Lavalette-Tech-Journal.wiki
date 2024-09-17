@@ -100,7 +100,7 @@ I know how to capture network traffic using Wireshark and I know how to apply fi
 ## Stuff I found useful:
 * show mac-address-table -shows the switches MAC address table when entering it in it's CLI.
 
-* Fast forward time button in Packet Tracer - Allows the simulation in Packet Tracer to be sped up instead of having to wait for connections to be established.
+* fast forward time button in Packet Tracer - Allows the simulation in Packet Tracer to be sped up instead of having to wait for connections to be established.
 
 ### Issues encountered during the lab:
 I had to restart the LAB because I forgot to add the static IP address by clicking eth0, instead I was changing the default gateway and DNS server for each computer. It is always important to make sure what you change is what you need to change before you do it. 
