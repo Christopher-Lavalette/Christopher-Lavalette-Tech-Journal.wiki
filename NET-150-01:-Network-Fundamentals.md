@@ -96,7 +96,7 @@ ARP or Address Resolution Protocol is used for mapping IP addresses to their MAC
 ### Make sure you know how to capture a packet and how to look through network traffic. 
 I know how to capture network traffic using Wireshark and I know how to apply filters to search for specific protocols like ARP or ICMP.
 
-# 9/17/24 - Lab 3-2 - .
+# 9/17/24 - Lab 4-1 - Observing ARP using Packet Tracer.
 ## Stuff I found useful:
 * 
 
@@ -106,4 +106,23 @@ I know how to capture network traffic using Wireshark and I know how to apply fi
 
 ## Questions to answer:
 
+# 9/17/24 - Lab 4-2 - Observing ARP using Packet Tracer.
+## Stuff I found useful:
+* 
+
+* 
+
+### Issues encountered during the lab:
+
+## Questions to answer:
+
+# 9/17/24 - Lab 4-3 - Observing ARP using Packet Tracer.
+## Stuff I found useful:
+* 
+
+* 
+
+### Issues encountered during the lab:
+
+## Questions to answer:
 
