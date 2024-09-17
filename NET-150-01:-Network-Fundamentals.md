@@ -96,6 +96,15 @@ ARP or Address Resolution Protocol is used for mapping IP addresses to their MAC
 ### Make sure you know how to capture a packet and how to look through network traffic. 
 I know how to capture network traffic using Wireshark and I know how to apply filters to search for specific protocols like ARP or ICMP.
 
+# 9/17/24 - Lab 4-3 - Observing ARP in Packet Tracer.
+## Stuff I found useful:
+* show mac-address-table -shows the switches MAC address table when entering it in it's CLI.
+
+* Fast forward time button in Packet Tracer - Allows the simulation in Packet Tracer to be sped up instead of having to wait for connections to be established.
+
+### Issues encountered during the lab:
+I had to restart the LAB because I forgot to add the static IP address by clicking eth0, instead I was changing the default gateway and DNS server for each computer. It is always important to make sure what you change is what you need to change before you do it. 
+
 # 9/17/24 - Lab 4-1 - Observing ARP using Packet Tracer.
 ## Stuff I found useful:
 * 
@@ -115,14 +124,3 @@ I know how to capture network traffic using Wireshark and I know how to apply fi
 ### Issues encountered during the lab:
 
 ## Questions to answer:
-
-# 9/17/24 - Lab 4-3 - Observing ARP using Packet Tracer.
-## Stuff I found useful:
-* 
-
-* 
-
-### Issues encountered during the lab:
-
-## Questions to answer:
-
