@@ -105,13 +105,14 @@ I know how to capture network traffic using Wireshark and I know how to apply fi
 ### Issues encountered during the lab:
 I had to restart the LAB because I forgot to add the static IP address by clicking eth0, instead I was changing the default gateway and DNS server for each computer. It is always important to make sure what you change is what you need to change before you do it. 
 
-# 9/17/24 - Lab 4-2 - Observing ARP using Packet Tracer.
+# 9/17/24 - Lab 4-2 - Setting up a networks IP and default gateway settings in Packet Tracer.
 ## Stuff I found useful:
-* 
+* simulation mode - simulation mode in packet tracer allows you to see what is currently happening in a simulation one step at a time. 
 
 * 
 
 ### Issues encountered during the lab:
+A simple issue I encountered during the lab was that I accidently entered the wrong IP for PC0 which prevented me from pinging any other devices on the network. 
 
 ## Questions to answer:
 ### How do you set the gateway address on a workstation in Packet Tracer?
