@@ -128,10 +128,18 @@ To turn on or off filters in Packet Tracers simulation mode, you first have to b
 
 # 9/17/24 - Lab 4-3 - Observing ARP using Packet Tracer.
 ## Stuff I found useful:
-* 
-
-* 
+* save NVRAM - On a network device such as on a router, saving the NVRAM allows for the device to store its network configuration information including its tables the device has built which it will maintain even after turned off and then back on. 
 
 ### Issues encountered during the lab:
+An issue I had with this lab was when I connected a router to a switch it would not actually register and the lights would stay red on the cable. To fix this I had to go into the router and enable the port manually, which I now know to do.  
 
 ## Questions to answer:
+### Document the use of "Simulation Mode"
+Simulation mode in Packet Tracer allows for the view of packet flow along with the view of specific protocols such as ICMP or ARP. To enter simulation mode in Packet Tracer, click on the simulation mode button in the bottom right of the Packet Tracer tab screen.   
+
+### Document how to save configurations on routers
+To save a router's configuration in Packet Tracer, click on the router you want to have saved, click config, and then click NVRAM. The configurations are now saved in the event of the router being unplugged.  
+
+### Enter useful Packet Tracer Tips/Tricks you pick up
+Using the fast forward button in simulation mode allows for much faster response time while waiting for each step in the simulation to take place.
+Holding the control button while selecting a device will allow for multiple devices to be placed without having to reselect which device you want to be added to the Packet Tracer scenario. 
