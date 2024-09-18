@@ -126,7 +126,7 @@ To enter simulation mode in Packet Tracer, click on the simulation button on the
 ### How do you set which types of packets you want to see in Simulation Mode?
 To turn on or off filters in Packet Tracers simulation mode, you first have to be in simulation mode, then you must click the edit filters button in the simulation mode tab. From there you are able to enable or disable filters based on what type of packets you want to see in simulation mode.
 
-# 9/17/24 - Lab 4-3 - Observing ARP using Packet Tracer.
+# 9/17/24 - Lab 4-3 - Connecting two networks with a router in Packet Tracer.
 ## Stuff I found useful:
 * save NVRAM - On a network device such as on a router, saving the NVRAM allows for the device to store its network configuration information including its tables the device has built which it will maintain even after turned off and then back on. 
 
