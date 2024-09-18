@@ -109,20 +109,22 @@ I had to restart the LAB because I forgot to add the static IP address by clicki
 ## Stuff I found useful:
 * simulation mode - simulation mode in packet tracer allows you to see what is currently happening in a simulation one step at a time. 
 
-* 
 
 ### Issues encountered during the lab:
 A simple issue I encountered during the lab was that I accidently entered the wrong IP for PC0 which prevented me from pinging any other devices on the network. 
 
 ## Questions to answer:
 ### How do you set the gateway address on a workstation in Packet Tracer?
+In Packet Tracer the steps to set a gateway address on a workstation are as follows: Click on the workstation you want to set a default gateway for, then click config, click settings, and then from there you can enter the gateway address you want to set.
 
 ### How do you set the IP and subnet mask on different interfaces of a multilayer switch?
+To change the IP and subnet mask for any interface on a multilayer switch, first click on the multilayer switch, click Config, then pick the ethernet interface that you want to set an IP or subnet mask for. 
 
 ### How do you enter simulation mode in Packet Tracer?
+To enter simulation mode in Packet Tracer, click on the simulation button on the bottom right of the Packet Tracer tab to enter simulation mode. You then also have the ability to set a filter for what simulation mode shows, as well as the ability to start what you want an in-depth view of by clicking the play button, forward button, or past button. 
 
 ### How do you set which types of packets you want to see in Simulation Mode?
-
+To turn on or off filters in Packet Tracers simulation mode, you first have to be in simulation mode, then you must click the edit filters button in the simulation mode tab. From there you are able to enable or disable filters based on what type of packets you want to see in simulation mode.
 
 # 9/17/24 - Lab 4-3 - Observing ARP using Packet Tracer.
 ## Stuff I found useful:
