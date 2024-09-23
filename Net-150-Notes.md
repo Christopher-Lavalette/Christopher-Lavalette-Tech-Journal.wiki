@@ -1,13 +1,21 @@
 OSI = 7 layers
 
 Sending Down
+
 L7 - Application - Software
+
 L6 - Presentation - Sets up/breaks down to send 
+
 L5 - Session - DNS, MAC,  etc. 
+
 L4 - Transport - Ports
+
 L3 - Network - IP
+
 L2 - Data Link - Collision detection
+
 L1 - Physical - Cable / wireless
+
 Receiving Up
 
 Data Ports
@@ -23,8 +31,11 @@ Private IP
 Home device’s IP
 
 LAN = Local access Network - Small Pc to Pc connections.
+
 WAN = Wide Access Network - Huge connection, LARGER than a MAN. 
+
 PAN = Personal Access Network Bluetooth devices, smartwatch to phone, etc.
+
 MAN = Metropolitan Access Network - City Wide Connections.
 
 Ethernet - Wired connections
