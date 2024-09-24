@@ -151,7 +151,8 @@ Holding the control button while selecting a device will allow for multiple devi
 * default gateway IP address convention - Default Gateway IPs should be either the first or last possible IP address for conventional purposes.
 
 ### Issues encountered during the lab:
-The hub did not give a different GUI input in the sniffer, when it probably should have, I messed around with it but I kept getting the same result, when I should have seen the hub GUI input show
+The hub did not give a different GUI input in the sniffer, when it probably should have, I messed around with it but I kept getting the same result, when I should have seen the hub GUI input show a broadcast destination IP.
 
 ## Questions to answer:
 ### How did you connect to a router?
+For a computer to router connection I used a copper cross-over cable, while for the connection of the router to the switch/hub, I used a normal straight-through cable. I then turned each interface to "on" in the router, and give each ethernet interface a different IP such as IPv4 address 192.168.1.1 for eth/0 and 192.168.2.1 for eth/1.
