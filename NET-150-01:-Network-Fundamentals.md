@@ -1,4 +1,4 @@
-## [[Net-150-Notes]]
+# [[Net-150-Notes]]
 # 9/6/24 - Lab 1-1 - Testing simple networking commands in CMD.
 ## Stuff I found useful:
 * ping - Pinging an IP or an address will result in 4 packets being sent to the destination to see if there is a response. Ping will list the time it took to get each response along with any failure of response.
