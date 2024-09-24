@@ -148,7 +148,7 @@ Holding the control button while selecting a device will allow for multiple devi
 # 9/24/24 - Lab 5-1 - Routing and pinging across networks with basic network devices.
 
 ## Stuff I found useful:
-* Default Gateway IPs should be either the first or last possible IP address for conventional purposes.
+* default gateway IP address convention - Default Gateway IPs should be either the first or last possible IP address for conventional purposes.
 
 ### Issues encountered during the lab:
 The hub did not give a different GUI input in the sniffer, when it probably should have, I messed around with it but I kept getting the same result, when I should have seen the hub GUI input show
