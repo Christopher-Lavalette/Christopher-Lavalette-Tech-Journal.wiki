@@ -144,3 +144,11 @@ To save a router's configuration in Packet Tracer, click on the router you want 
 ### Enter useful Packet Tracer Tips/Tricks you pick up
 Using the fast forward button in simulation mode allows for much faster response time while waiting for each step in the simulation to take place.
 Holding the control button while selecting a device will allow for multiple devices to be placed without having to reselect which device you want to be added to the Packet Tracer scenario. 
+
+# 9/24/24 - Lab 5-1 - Testing simple networking commands in CMD.
+
+## Stuff I found useful:
+
+### Issues encountered during the lab:
+
+## Questions to answer:
