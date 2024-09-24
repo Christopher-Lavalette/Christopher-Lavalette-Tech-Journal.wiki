@@ -151,7 +151,7 @@ Holding the control button while selecting a device will allow for multiple devi
 * default gateway IP address convention - Default Gateway IPs should be either the first or last possible IP address for conventional purposes.
 
 ### Issues encountered during the lab:
-The hub did not give a different GUI input in the sniffer, when it probably should have, I messed around with it but I kept getting the same result, when I should have seen the hub GUI input show a broadcast destination IP.
+The hub did not give a different GUI input in the sniffer, when it probably should have, I messed around with it but I kept getting the same result, when I probably should have seen the sniffer show request and reply packets from both Ping Me and PC6.
 
 ## Questions to answer:
 ### How did you connect to a router?
