@@ -145,10 +145,13 @@ To save a router's configuration in Packet Tracer, click on the router you want 
 Using the fast forward button in simulation mode allows for much faster response time while waiting for each step in the simulation to take place.
 Holding the control button while selecting a device will allow for multiple devices to be placed without having to reselect which device you want to be added to the Packet Tracer scenario. 
 
-# 9/24/24 - Lab 5-1 - Testing simple networking commands in CMD.
+# 9/24/24 - Lab 5-1 - Routing and pinging across networks with basic network devices.
 
 ## Stuff I found useful:
+* Default Gateway IPs should be either the first or last possible IP address for conventional purposes.
 
 ### Issues encountered during the lab:
+The hub did not give a different GUI input in the sniffer, when it probably should have, I messed around with it but I kept getting the same result, when I should have seen the hub GUI input show
 
 ## Questions to answer:
+### How did you connect to a router?
