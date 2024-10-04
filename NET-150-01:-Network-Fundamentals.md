@@ -156,3 +156,5 @@ The hub did not give a different GUI input in the sniffer, when it probably shou
 ## Questions to answer:
 ### How did you connect to a router?
 For a computer to router connection I used a copper cross-over cable, while for the connection of the router to the switch/hub, I used a normal straight-through cable. I then turned each interface to "on" in the router, and give each ethernet interface a different IP such as IPv4 address 192.168.1.1 for eth/0 and 192.168.2.1 for eth/1.
+
+# 10/04/24 - Lab 6-1 - Creating Subnets.
