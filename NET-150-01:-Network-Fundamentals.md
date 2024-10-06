@@ -160,6 +160,7 @@ For a computer to router connection I used a copper cross-over cable, while for 
 # 10/04/24 - Lab 6-1 - Creating Subnets Charts.
 ## Stuff I found useful:
 Subnet Table
+
 [SpreadSheet Link](https://docs.google.com/spreadsheets/d/1vU6Ju875bm08mGokzm9XKOCTqJOwRTtTbnivhV04aJ8/edit?usp=sharing)
 
 ### Issues encountered during the lab:
