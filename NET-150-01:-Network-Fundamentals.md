@@ -167,4 +167,11 @@ Subnet Table
 No issues were encountered, it did take a while to get used to how each network gets subnetted.
 
 
-# 10/04/24 - Lab 6-2 - Creating Classful Subnets.
+# 10/04/24 - Lab 6-2 - Creating Subnet Networks in Packet Tracer.
+## Stuff I found useful:
+* serial connector router terminal interface - For some of the routers in Packet Tracer will need to to add the physical serial connector inside the router, this can be done by clicking on a router and viewing the physical configuration for the router, the serial interface will be the bottom right rectangle with ports, which can be dragged into an open slot in the router.
+
+* rip settings - In order for a router to reach another network behind a router, its RIP settings need to include the network ID IP address for a successful connection between devices behind a router.
+
+### Issues encountered during the lab:
+When I first went through this lab I tried doing it without watching the sample video, which made it very hard to link the routers together using the serial cable needed to connect them. I was also unable to make a connection to any of the computers outside of a subnet because I did not know you needed to change their RIP settings for the routers to "advertise" the network. After watching through the video I was able to successfully complete the lab.
