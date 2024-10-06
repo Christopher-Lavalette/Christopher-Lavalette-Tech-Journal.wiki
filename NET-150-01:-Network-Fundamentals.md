@@ -167,7 +167,7 @@ Subnet Table
 No issues were encountered, it did take a while to get used to how each network gets sub-netted.
 
 
-# 10/04/24 - Lab 6-2 - Creating Subnet Networks in Packet Tracer.
+# 10/06/24 - Lab 6-2 - Creating Subnet Networks in Packet Tracer.
 ## Stuff I found useful:
 * serial connector router terminal interface - For some of the routers in Packet Tracer will need to to add the physical serial connector inside the router, this can be done by clicking on a router and viewing the physical configuration for the router, the serial interface will be the bottom right rectangle with ports, which can be dragged into an open slot in the router.
 
