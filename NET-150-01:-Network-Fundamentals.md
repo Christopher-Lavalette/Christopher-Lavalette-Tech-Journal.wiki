@@ -164,7 +164,7 @@ Subnet Table
 [SpreadSheet Link](https://docs.google.com/spreadsheets/d/1vU6Ju875bm08mGokzm9XKOCTqJOwRTtTbnivhV04aJ8/edit?usp=sharing)
 
 ### Issues encountered during the lab:
-No issues were encountered, it did take a while to get used to how each network gets subnetted.
+No issues were encountered, it did take a while to get used to how each network gets sub-netted.
 
 
 # 10/04/24 - Lab 6-2 - Creating Subnet Networks in Packet Tracer.
@@ -173,5 +173,7 @@ No issues were encountered, it did take a while to get used to how each network 
 
 * rip settings - In order for a router to reach another network behind a router, its RIP settings need to include the network ID IP address for a successful connection between devices behind a router.
 
+* pdu - Instead of having to go into a devices CMD to ping, the closed envelope icon in Packet Tracer called PDU can be clicked, and then by clicking on a source then destination, you can see if the connection between devices is successful.
+
 ### Issues encountered during the lab:
-When I first went through this lab I tried doing it without watching the sample video, which made it very hard to link the routers together using the serial cable needed to connect them. I was also unable to make a connection to any of the computers outside of a subnet because I did not know you needed to change their RIP settings for the routers to "advertise" the network. After watching through the video I was able to successfully complete the lab.
+When I first went through this lab I tried doing it without watching the sample video, which made it very hard to link the routers together using the serial cable needed to connect them. I was also unable to make a connection to any of the computers outside of a subnet because I did not know you needed to change their RIP settings for the routers to "advertise" the network. After watching through the video I was able to successfully complete the lab. I did not play around with any IOS settings.
