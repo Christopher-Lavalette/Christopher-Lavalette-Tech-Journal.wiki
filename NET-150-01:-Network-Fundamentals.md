@@ -184,9 +184,10 @@ rip 2 - rip 2 can be applied to a Packet Tracer router by entering it's command 
 
 [Route Table for Lab 7-1 LINK](https://docs.google.com/document/d/1b3GyQzmahqMPqGyPdzKD3KrF-0eZGvUcGs42tvZHb8I/edit?usp=sharing)
 
-## Questions to answer:
-###What gave you the most difficulty and what lessons learned do you wish to carry forward? It can be a continuation of deliverable 1 if you wish. 
-
 ### Issues encountered during the lab:
 A large issue I had was that I kept reloading the lab from a save, and then a connection that was working before would stop working, and I spent a lot of time trying to fix the issue, but I turned the router on and off and it was fixed. 
 Another thing with Packet Tracer is if issues are being had with a device, reopen all of its windows such as all of a routers connections, and the issue may be fixed. 
+
+## Questions to answer:
+### What gave you the most difficulty and what lessons learned do you wish to carry forward? It can be a continuation of deliverable 1 if you wish. 
+Technical issues kept happening for me, and I had to restart the Packet Tracer simulation a few times. If possible, do the labs in one sitting to limit possible issues from reopening the Packet Tracer simulation, especially if switching desktops you are using for Packet Tracer.
