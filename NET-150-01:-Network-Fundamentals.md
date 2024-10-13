@@ -177,3 +177,16 @@ No issues were encountered, it did take a while to get used to how each network 
 
 ### Issues encountered during the lab:
 When I first went through this lab I tried doing it without watching the sample video, which made it very hard to link the routers together using the serial cable needed to connect them. I was also unable to make a connection to any of the computers outside of a subnet because I did not know you needed to change their RIP settings for the routers to "advertise" the network. After watching through the video I was able to successfully complete the lab. I did not play around with any IOS settings.
+
+# 10/13/24 - Lab 7-1 - Creating a cross-site network using subnetting.
+## Stuff I found useful:
+rip 2 - rip 2 can be applied to a Packet Tracer router by entering it's command line and typing "router rip" (enter/newline) "version 2".
+
+[Route Table for Lab 7-1 LINK](https://docs.google.com/document/d/1b3GyQzmahqMPqGyPdzKD3KrF-0eZGvUcGs42tvZHb8I/edit?usp=sharing)
+
+## Questions to answer:
+###What gave you the most difficulty and what lessons learned do you wish to carry forward? It can be a continuation of deliverable 1 if you wish. 
+
+### Issues encountered during the lab:
+A large issue I had was that I kept reloading the lab from a save, and then a connection that was working before would stop working, and I spent a lot of time trying to fix the issue, but I turned the router on and off and it was fixed. 
+Another thing with Packet Tracer is if issues are being had with a device, reopen all of its windows such as all of a routers connections, and the issue may be fixed. 
