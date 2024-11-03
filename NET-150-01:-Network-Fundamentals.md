@@ -195,3 +195,26 @@ Technical issues kept happening for me, and I had to restart the Packet Tracer s
 # 10/26/24 - Lab 9-1 - Static Routing in Packet Tracer.
 ## Stuff I found useful:
 Next hop - the next hop tells the networking device, typically a router, where to send data packets to for a network it is not aware of the network existing.
+
+### Issues encountered during the lab:
+No issues where encountered during this lab.
+
+# 10/26/24 - Lab 10-1 - Static Routing in Packet Tracer.
+## Stuff I found useful:
+show ip route- a command you can enter into CISCO routers to show the IP table the device has.
+
+### Issues encountered during the lab:
+After using the provided Packet Tracer file instead of the file I created in a previous Lab I had no problems. Packet Tracer is not without it's problems and when switching between devices while working in a Packet Tracer file issues can occur.
+
+## Questions to answer:
+### Add an entry for configuring RIPv2 on Cisco
+For a router you want RIPv2 on in Packet Tracer: Click on the router, enter its CLI, type:
+router rip
+version 2
+This will set the router to use RIPv2 which allows for the routers to mange IPs of differing subnets at the same time.
+To add a network after this, which is better then using the router RIP GUI, type:
+Network ___.___.___.___
+
+
+### Include any troubleshooting steps you had to take
+(Listed above in the issues encountered during lab section of this lab's journal.)
