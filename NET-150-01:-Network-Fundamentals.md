@@ -199,7 +199,7 @@ Next hop - the next hop tells the networking device, typically a router, where t
 ### Issues encountered during the lab:
 No issues where encountered during this lab.
 
-# 10/26/24 - Lab 10-1 - Static Routing in Packet Tracer.
+# 11/3/24 - Lab 10-1 - Static Routing in Packet Tracer.
 ## Stuff I found useful:
 show ip route- a command you can enter into CISCO routers to show the IP table the device has.
 
