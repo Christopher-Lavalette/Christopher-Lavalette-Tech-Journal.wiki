@@ -209,11 +209,15 @@ After using the provided Packet Tracer file instead of the file I created in a p
 ## Questions to answer:
 ### Add an entry for configuring RIPv2 on Cisco
 For a router you want RIPv2 on in Packet Tracer: Click on the router, enter its CLI, type:
+
 router rip
+
 version 2
+
 This will set the router to use RIPv2 which allows for the routers to mange IPs of differing subnets at the same time.
 To add a network after this, which is better then using the router RIP GUI, type:
-Network ___.___.___.___
+
+Network ---.---.---.---
 
 
 ### Include any troubleshooting steps you had to take
