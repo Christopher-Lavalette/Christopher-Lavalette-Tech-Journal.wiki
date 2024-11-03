@@ -191,3 +191,7 @@ Another thing with Packet Tracer is if issues are being had with a device, reope
 ## Questions to answer:
 ### What gave you the most difficulty and what lessons learned do you wish to carry forward? It can be a continuation of deliverable 1 if you wish. 
 Technical issues kept happening for me, and I had to restart the Packet Tracer simulation a few times. If possible, do the labs in one sitting to limit possible issues from reopening the Packet Tracer simulation, especially if switching desktops you are using for Packet Tracer.
+
+# 10/26/24 - Lab 9-1 - Static Routing in Packet Tracer.
+## Stuff I found useful:
+Next hop - the next hop tells the networking device, typically a router, where to send data packets to for a network it is not aware of the network existing.
