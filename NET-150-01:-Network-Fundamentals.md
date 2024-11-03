@@ -222,3 +222,10 @@ Network ---.---.---.---
 
 ### Include any troubleshooting steps you had to take
 (Listed above in the issues encountered during lab section of this lab's journal.)
+
+# 11/3/24 - Lab 10-2 - Static Routing with VLANs in Packet Tracer.
+## Stuff I found useful:
+VLANs - To set a VLAN in packet tracer click on the switch you have connecting devices you want the VLAN to cover, enter config, VLAN Database, and add a number which is not already being used for the VLAN, and give the VLAN a name. Go to each interface you want to be part of the VLAN and change the VLAN to match the number you want for the VLAN you want.
+
+### Issues encountered during the lab:
+No serious issues were encountered during this Lab. 
