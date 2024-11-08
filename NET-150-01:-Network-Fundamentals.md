@@ -247,3 +247,10 @@ Routing on a stick involves multiple VLANS being given to a router through a sin
 
 ### Why can't PC's on different VLANs ping one another?
 PCs would be put on different VLANs in order to not allow them to communicate with each by design, this means each VLAN is isolated from the others at the layer 2 level, and without a layer 3 device such as a router to bridge the gaps, the PCs on VLAN 30 will not be able to ping the PC on VLAN 45 without a router.
+
+# 11/5/24 - Lab 11-2 - Creating VLANs in Packet Tracer with a Router
+## Stuff I found useful:
+Router VLANs - VLANs are also able to be set and created on a router, to do this, click on a router enter it's VLAN Database, and add a unique VLAN name and VLAN number that matches a VLAN that is set with different PCs.
+
+### Issues encountered during the lab:
+Multiple pings were required to make a connection appear in packet tracer between different VLAN's PCs.
