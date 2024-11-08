@@ -244,3 +244,6 @@ No issues were encountered during this lab.
 ## Questions to answer:
 ### RESEARCH ROUTER ON A STICK AND KNOW HOW TO IMPLEMENT IT!
 Routing on a stick involves multiple VLANS being given to a router through a single cable. This is done by changing a switches' interface going to the router to a trunk interface type.
+
+### Why can't PC's on different VLANs ping one another?
+PCs would be put on different subnets in order to not allow them to communicate with each by design, this means each VLAN is isolated from the others at the layer 2 level, and without a layer 3 device such as a router to bridge the gaps, the PCs on VLAN 30 will not be able to ping the PC on VLAN 45 without a router.
