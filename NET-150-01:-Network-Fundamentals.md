@@ -229,3 +229,18 @@ VLANs - To set a VLAN in packet tracer click on the switch you have connecting d
 
 ### Issues encountered during the lab:
 No serious issues were encountered during this Lab. 
+
+# 11/5/24 - Lab 11-1 - Creating VLANs in Packet Tracer
+## Stuff I found useful:
+VLANs - To create VLANs on a Network Switch in Packet Tracer, Click on the switch you want to be configured, enter the switch's config tab, click on VLAN Database, add a number not already being used by another VLAN with a name as well. Go to each interface you want to be changed, such as FastEthernet0/1, and change the VLAN number to change the VLAN that interface is part of.
+
+Switch Trunk - To change a switch interface to trunk: enter the switch's config tab, click an interface such as FastEthernet0/1, click access and change the setting to trunk.
+
+Switch Access -  To change a switch interface type to access: enter the switch's config tab, click an interface such as FastEthernet0/1, click trunk and change the setting to access.
+
+### Issues encountered during the lab:
+No issues were encountered during this lab.
+
+## Questions to answer:
+### RESEARCH ROUTER ON A STICK AND KNOW HOW TO IMPLEMENT IT!
+Routing on a stick involves multiple VLANS being given to a router through a single cable. This is done by changing a switches' interface going to the router to a trunk interface type.
