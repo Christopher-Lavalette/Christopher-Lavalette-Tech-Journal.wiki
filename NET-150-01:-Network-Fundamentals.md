@@ -254,3 +254,12 @@ Router VLANs - VLANs are also able to be set and created on a router, to do this
 
 ### Issues encountered during the lab:
 Multiple pings were required to make a connection appear in packet tracer between different VLAN's PCs.
+
+# 11/12/24 - Lab 12-1 - Configuring a wireless router in Packet Tracer
+## Stuff I found useful:
+how to get to configuration settings in a wireless router in packet tracer - Click on the router you want to configure, then click to enter the wireless router's GUI tab. Inside the GUI tab you are able to manage different settings for the router and it's security, such as if it is broadcasting its SSID in the basic wireless settings, or if you are changing the IP for the Wireless router, or the channel the router is operating off of.
+
+how to change the configuration settings for a laptop in packet tracer - click on the laptop click on the desktop, then click profiles, and click new profiles to create a profile, or click on a pre existing profile to manage it. Inside of create a new profile, you are able to make a name for the profile, and then you are able to pick a wireless router if it is broadcasting or you are able to click on advance settings, were you can then manually enter the wireless routers SSID and Password as well as what security it is using for connections.
+
+### Issues encountered during the lab:
+No issues were encountered during this lab.
