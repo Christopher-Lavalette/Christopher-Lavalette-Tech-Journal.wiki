@@ -1,3 +1,3 @@
-# [[SYS-255-Notes]]
+# [[SYS-255-In-class-Notes]]
 ## 1/16/2025 - 1/22/2025 (Week 1)
-This week 
+This week I set up a Windows VM to a Pfsense firewall VM. 
