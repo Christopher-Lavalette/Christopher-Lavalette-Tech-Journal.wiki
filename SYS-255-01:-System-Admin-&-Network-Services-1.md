@@ -15,4 +15,4 @@ An upstream Gateway is the next-hop address used to route traffic past the curre
 3. Pfsense 
 
 
-[[Refrences]]
+[[References]]
