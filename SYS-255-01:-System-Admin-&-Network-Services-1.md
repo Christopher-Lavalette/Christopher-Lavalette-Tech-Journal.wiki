@@ -10,7 +10,7 @@ Before I could access the Pfsense GUI on Windows in a chrome tab, I had to manag
 An upstream Gateway is the next-hop address used to route traffic past the current network, often in multi-layered networks (Deciso).
 
 2. DHCP6
-
+DHCP6 Is similar to DHCP  where it assigns addresses automatically to hosts but for IPv6 IP addresses instead (IBM).
 
 3. Pfsense 
 
