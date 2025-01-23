@@ -6,6 +6,6 @@ For this assignment I started by adding interfaces to the Pfsense firewall VM, a
 # Pfsense setup on Windows in GUI
 Before I could access the Pfsense GUI on Windows in a chrome tab, I had to manage the IPV4 connection in settings, entering the IP that the Windows VM uses, along with the default gateway which was the LAN IP address I assigned in the Pfsense VM. Now that the network addresses were properly assigned I could now enter the default gateway into a web explorer which allows for the connection to the Pfsense GUI. Going through the Pfsense setup process is straight forward, and once completed allows for the connection onto the internet. 
 # Tech Terms I found Interesting
-1.
-2.
-3.
+1. Upstream gateway address
+2. DHCP6
+3. Pfsense 
