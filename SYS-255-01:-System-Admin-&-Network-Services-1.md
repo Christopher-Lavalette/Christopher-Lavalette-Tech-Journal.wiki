@@ -9,3 +9,4 @@ Before I could access the Pfsense GUI on Windows in a chrome tab, I had to manag
 1. Upstream gateway address
 2. DHCP6
 3. Pfsense 
+[[Refrences]]
