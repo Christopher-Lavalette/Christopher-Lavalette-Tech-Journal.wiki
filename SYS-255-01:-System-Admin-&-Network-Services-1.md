@@ -6,4 +6,4 @@ Setting up and connecting a Windows VM to a pfSense firewall VM for use on the I
 Setting up and connecting to a DNS server using VMs.
 
 # [[2/13/2025 - 2/19/2025 (Week3 Lab 03)]]
-Configuring a RockyOS system, using Windows PowerShell to connect remotely to said systems user account. 
+Configuring a RockyOS system, using Windows PowerShell to connect remotely to said system's user account. 
