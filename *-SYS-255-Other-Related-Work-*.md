@@ -1,1 +1,1 @@
-# [[Linux File Permissions/ File permissions Assignment]]
+# [[Linux File Permissions/File Permissions Assignment]]
