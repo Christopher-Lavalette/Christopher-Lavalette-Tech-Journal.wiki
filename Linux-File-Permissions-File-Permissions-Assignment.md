@@ -44,6 +44,8 @@ Shows what groups the selected user belongs to.
 When looking for the permissions of a directory, you will find an assortment of letters and dashes. These are the set permissions for the directory. They can be read as follows:
 
 The user permissions - group permissions - everyone else. 
-R - read
-W - write
-X - execute
+### R - read
+
+### W - write
+
+### X - execute
