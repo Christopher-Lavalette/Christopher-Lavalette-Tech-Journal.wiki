@@ -7,3 +7,6 @@ Setting up and connecting to a DNS server using VMs.
 
 # [[2/13/2025 - 2/19/2025 (Week3 Lab 03)]]
 Configuring a RockyOS system, using Windows PowerShell to connect remotely to said system's user account. 
+
+# [[ 2/13/2025 - 2/19/2025 (Week4 Lab 04)]]
+Setting up a DHCP server to allow for dynamic IP addressing on the VM network.
