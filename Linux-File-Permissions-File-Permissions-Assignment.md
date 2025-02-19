@@ -21,11 +21,12 @@ Changes the chosen group to the chosen directory
 ### echo ("File name") > (/ExampleDirectory/(file name).txt)
 Creates a file of a chosen name to a chosen directory
 
-### chmod ((ExamplePermision 1) + (ExamplePermission 2)) (Example Directory)
+### chmod ((ExamplePermision 1) + (ExamplePermission 2)) (/Example Directory)
 Modifies User permissions as requested for the chosen directory
 
 ### chmod (o-(ExamplePermissions)) (/Exampledirectory)
 This will remove the chosen permissions that "others" can do with the chosen directory.
+To change user permissions use a U instead of the o. Alternatively r will change group permissions. 
 
 ### id (ExampleUser)
 Shows what groups the selected user is in
@@ -34,3 +35,6 @@ Shows what groups the selected user is in
 When looking for the permissions of a directory, you will find an assortment of letters and dashes. These are the set permissions for the directory. They can be read as follows:
 
 The user permissions - group permissions - everyone else. 
+R - read
+W - write
+X - execute
