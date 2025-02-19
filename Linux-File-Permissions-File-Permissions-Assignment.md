@@ -24,8 +24,11 @@ Shows the permissions for the directory.
 ### chgrp (ExampleGroup) (/ExampleDirectory)
 Changes the chosen group to the chosen directory.
 
-### echo ("File name") > (/ExampleDirectory/(file name).txt)
+### echo ("TestExampleText") > (/ExampleDirectory/(file name).txt)
 Creates a file of a chosen name to a chosen directory.
+
+### echo ("TestExampleText") >> (/ExampleDirectory/(file name).txt)
+Appends to a file of a chosen name to a chosen directory.
 
 ### chmod ((ExamplePermision 1) + (ExamplePermission 2)) (/Example Directory)
 Modifies User permissions as requested for the chosen directory.
