@@ -9,6 +9,8 @@ Allows for the changing of a user's password.
 ### usermod -aG (ExampleGroup) (ExampleUser)
 Adds the chosen user to the chosen group. 
 
+### mkdir (/ExampleDirectory)
+
 ### su - (ExampleUser)
 Logs into the selected user account.
 
