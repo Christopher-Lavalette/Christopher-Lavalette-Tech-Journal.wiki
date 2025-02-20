@@ -40,6 +40,9 @@ To change user permissions use a U instead of the o. Alternatively r will change
 ### id (ExampleUser)
 Shows what groups the selected user belongs to.
 
+### chown ((Owner):(Group)) (/ExampleDirectory/(ExampleText.txt))
+Changes the owner of a file along with the group that has group permissions.
+
 # How to read the permissions for any directory
 When looking for the permissions of a directory, you will find an assortment of letters and dashes. These are the set permissions for the directory. They can be read as follows:
 
