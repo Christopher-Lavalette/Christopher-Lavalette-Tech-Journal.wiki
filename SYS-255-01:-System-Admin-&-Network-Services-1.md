@@ -11,4 +11,7 @@ Configuring a RockyOS system, using Windows PowerShell to connect remotely to sa
 # [[ 2/13/2025 - 2/19/2025 (Week4 Lab 04)]]
 Setting up a DHCP server to allow for dynamic IP addressing on the VM network.
 
+# [[2/20/2025 - 2/26/2025 (Week5 Lab 05)]]
+Editing group policies and creating OUIs in the active directory. 
+
 ## [[* SYS 255 Other Related Work *]]
