@@ -52,3 +52,5 @@ The user permissions - group permissions - everyone else.
 ### W - write
 
 ### X - execute
+
+The permissions are a row of 10 dashes the first dash is reserved for the type of file or directory you are looking at, the next nine dashes are separated for the user permissions, the group permissions, and the other permissions. Each set of permissions is assigned with three dashes, and the permissions allowed to be set are as shown above.
