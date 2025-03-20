@@ -20,4 +20,7 @@ Editing group policies and creating OUIs in the active directory.
 # [[3/6/2025 - 3/19/2025 (Week7 Lab 07)]]
 Setting up and managing file sharing over a domain.  
 
+# [[3/20/2025 - 3/26/2025 (Week8 Lab 08)]]
+Setting up an Apache server.  
+
 ## [[* SYS 255 Other Related Work *]]
