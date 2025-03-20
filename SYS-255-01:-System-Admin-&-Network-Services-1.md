@@ -14,4 +14,10 @@ Setting up a DHCP server to allow for dynamic IP addressing on the VM network.
 # [[2/20/2025 - 2/26/2025 (Week5 Lab 05)]]
 Editing group policies and creating OUIs in the active directory. 
 
+# [[2/20/2025 - 2/26/2025 (Week5 Lab 05)]]
+Editing group policies and creating OUIs in the active directory. 
+
+# [[3/6/2025 - 3/19/2025 (Week7 Lab 07)]]
+Setting up and managing file sharing over a domain.  
+
 ## [[* SYS 255 Other Related Work *]]
