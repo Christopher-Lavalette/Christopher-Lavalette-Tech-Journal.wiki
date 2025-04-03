@@ -1,6 +1,4 @@
 <html>
-<head>
-</head>
 <body>
     <header>
         <h1> Welcome to Christopher Lavalette's Tech Journal! </h1>
