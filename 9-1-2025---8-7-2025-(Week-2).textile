@@ -4,6 +4,6 @@ When creating a webpage in HTML, the ability to navigate multiple pages across a
 
 ** relative links **
 
-<a href="../"> Back to (wherever) <(slash) a>
-<a href="./locations/location/location.html"> Go to (What ever location) <(slash) a>
+< href="../"> Back to (wherever) <(slash) a>
+< href="./locations/location/location.html"> Go to (What ever location) <(slash) a>
 
