@@ -1,0 +1,11 @@
+<html>
+<body>
+    <header>
+        <h1> Welcome to Christopher Lavalette's Tech Journal for SYS-265! </h1>
+    </header>
+
+<h2> Course Weekly Tech Journals </h2>
+<h3> [[Week01: 1/13/26 - 1/19/26]] </h3>
+
+</body>
+</html>
