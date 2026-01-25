@@ -6,6 +6,6 @@
 
 <h2> Course Weekly Tech Journals </h2>
 <h3> [[Week01: 1/13/26 - 1/19/26]] </h3>
-
+<h3> [[Week02: 1/20/26 - 1/26/26]] </h3>
 </body>
 </html>
