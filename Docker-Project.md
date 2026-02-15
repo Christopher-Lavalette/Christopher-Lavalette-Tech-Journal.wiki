@@ -1,3 +1,7 @@
+### Docker Project: Flask Python Website Tool
+
+This guide will cover how to begin using the Flask website creation tool which is entirely customable using python coding. For the purposes of this guide and project the website will only have the functionality of a list which can have names added to it through the website URL. This project utalizes both a website front and an SQL database back end.
+
 ### LOCATION: Do Everything From Your Home Directory
 
 ```bash
