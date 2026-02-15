@@ -4,7 +4,7 @@
 cd ~
 ```
 
-### 1 Create Project Directory
+### 1. Create Project Directory
 
 This will create:
 
@@ -35,7 +35,7 @@ You should see:
 /home/YOUR_USER/flask-docker-app
 ```
 
-### 2 Create `requirements.txt`
+### 2. Create `requirements.txt`
 
 Location:
 
@@ -50,7 +50,7 @@ psycopg2-binary
 EOF
 ```
 
-### 3 Create `app.py`
+### 3. Create `app.py`
 
 Location:
 
@@ -99,7 +99,7 @@ if __name__ == '__main__':
 EOF
 ```
 
-### 4 Create `Dockerfile`
+### 4. Create `Dockerfile`
 
 Location:
 
@@ -122,7 +122,7 @@ CMD ["python", "app.py"]
 EOF
 ```
 
-### 5 Create `docker-compose.yml`
+### 5. Create `docker-compose.yml`
 
 Location:
 
@@ -157,7 +157,7 @@ EOF
 ```
 
 
-### 6 Final Directory Structure Must Look Like This
+### 6. Final Directory Structure Must Look Like This
 
 From:
 
@@ -181,7 +181,7 @@ requirements.txt
 ```
 
 
-### 7 Build and Run (Run From Same Directory)
+### 7. Build and Run (Run From Same Directory)
 
 You MUST be inside:
 
