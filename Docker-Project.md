@@ -1,40 +1,56 @@
-# Create Project Directory
+### ✅ LOCATION: Do Everything From Your Home Directory
+
+```bash
+cd ~
+```
+
+### 1️⃣ Create Project Directory
+
 This will create:
 
-
+```
 /home/YOUR_USER/flask-docker-app
+```
 
-
-bash
+```bash
 mkdir flask-docker-app
 cd flask-docker-app
-
+```
 
 Everything below must be created inside:
+
+```
 /home/YOUR_USER/flask-docker-app
+```
 
 Verify:
 
-bash
+```bash
 pwd
+```
 
 You should see:
-/home/YOUR_USER/flask-docker-app
 
-Create “requirements.txt”
+```
+/home/YOUR_USER/flask-docker-app
+```
+
+### 2️⃣ Create `requirements.txt`
 
 Location:
+
+```
 /home/YOUR_USER/flask-docker-app/requirements.txt
+```
 
-
+```bash
 cat > requirements.txt <<EOF
 flask
 psycopg2-binary
 EOF
+```
 
-
-
-Create `app.py`
+### 3️⃣ Create `app.py`
 
 Location:
 
@@ -81,13 +97,17 @@ def home():
 if __name__ == '__main__':
     app.run(host='0.0.0.0', port=5000)
 EOF
+```
 
-Create `Dockerfile`
+### 4️⃣ Create `Dockerfile`
 
 Location:
+
+```
 /home/YOUR_USER/flask-docker-app/Dockerfile
+```
 
-
+```bash
 cat > Dockerfile <<EOF
 FROM python:3.9
 
@@ -100,14 +120,17 @@ COPY . .
 
 CMD ["python", "app.py"]
 EOF
+```
 
-
-Create `docker-compose.yml`
+### 5️⃣ Create `docker-compose.yml`
 
 Location:
 
+```
 /home/YOUR_USER/flask-docker-app/docker-compose.yml
+```
 
+```bash
 cat > docker-compose.yml <<EOF
 version: '3.8'
 
@@ -131,30 +154,59 @@ services:
 volumes:
   postgres_data:
 EOF
+```
 
-Final Directory Structure Must Look Like This
 
-./flask-docker-app
+### 6️⃣ Final Directory Structure Must Look Like This
 
+From:
+
+```
+/home/YOUR_USER/flask-docker-app
+```
+
+Run:
+
+```bash
+ls
+```
+
+You must see:
+
+```
 app.py
 Dockerfile
 docker-compose.yml
 requirements.txt
+```
 
 
-
-Build and Run
+### 7️⃣ Build and Run (Run From Same Directory)
 
 You MUST be inside:
+
+```
 /home/YOUR_USER/flask-docker-app
+```
 
 Then run:
-docker-compose up --build -d
 
-Access It
+```bash
+docker-compose up --build -d
+```
+
+
+### 8️⃣ Access It
+
 From browser:
+
+```
 http://SERVER_IP:8080
+```
 
 Add:
+
+```
 http://SERVER_IP:8080/?name=Chris
+```
 
