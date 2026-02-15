@@ -109,6 +109,10 @@ EOF
 
 ### 4. Create `Dockerfile`
 
+
+
+[Link to Dockerfile file](https://github.com/Christopher-Lavalette/Christopher-Lavalette-Tech-Journal/blob/main/SYS265/docker01/Dockerfile)
+
 Location:
 
 ```
@@ -132,6 +136,9 @@ EOF
 
 ### 5. Create `docker-compose.yml`
 
+
+
+[Link to docker-compose.yml](https://github.com/Christopher-Lavalette/Christopher-Lavalette-Tech-Journal/blob/main/SYS265/docker01/docker-compose.yml)
 Location:
 
 ```
