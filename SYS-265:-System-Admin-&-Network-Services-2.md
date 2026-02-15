@@ -9,5 +9,7 @@
 <h3> [[Week02: 1/20/26 - 1/26/26]] </h3>
 <h3> [[Week04: 2/3/26 - 2/9/26]] </h3>
 <h3> [[Week05: 2/10/26 - 2/16/26]] </h3>
+<h2> [[*Other SYS265 Related Assignments*]] </h3>
+
 </body>
 </html>
