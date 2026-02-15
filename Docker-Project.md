@@ -36,6 +36,7 @@ You should see:
 ```
 
 ### 2. Create `requirements.txt`
+[Link to requirements.txt file](https://github.com/Christopher-Lavalette/Christopher-Lavalette-Tech-Journal/blob/main/SYS265/docker01/requirements.txt)
 
 Location:
 
